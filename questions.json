@@ -3,7 +3,7 @@
     "id": 1,
     "question": "Comment se nomme ce chat ?",
     "reponses": ["Bob Cat", "Nyan Cat", "Grumpy Cat", "Michel Catson"],
-    "bonne_reponse": 2
+    "bonne_reponse": 1
   },
   {
     "id": 2,
@@ -40,23 +40,23 @@
     "question": "Voici une légende vivante d'internet, l'un des premiers meme jamais établi, quel est son nom ?",
     "reponses": ["Thor's in", "The naked hipster", "Franck Leboeuf", "Techno Viking"],
     "bonne_reponse": 3
-  }
+  },
   {
     "id": 8,
     "question": "Que vaut ce sourire malicieux de cette jeune fille ? ",
     "reponses": ["Un incendie", "Un camion à glace", "Une fête foraine", "Son frère attaché à un arbre"],
     "bonne_reponse": 0
-  }
+  },
   {
     "id": 9,
     "question": "Nothing to worry about, it's just...",
     "reponses": ["A dog with some pants", "A collective illusion", "some wierd design", "...dad... you're back home ?"],
     "bonne_reponse": 1
-  }
+  },
   {
     "id": 10,
-    "question": "Combien de fois par jour bat un cœur humain en moyenne ?",
-    "reponses": ["50 000", "100 000", "200 000", "500 000"],
-    "bonne_reponse": 1
+    "question": "Quel bruit va faire cette batte ?",
+    "reponses": ["Chounk", "Bang", "Bonk", "Ka-boum"],
+    "bonne_reponse": 2
   }
 ]
