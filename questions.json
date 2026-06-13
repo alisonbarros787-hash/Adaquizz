@@ -25,9 +25,9 @@
   },
   {
     "id": 5,
-    "question": "Quelle est la durée de vie d'un globule rouge ?",
-    "reponses": ["7 jours", "30 jours", "120 jours", "1 an"],
-    "bonne_reponse": 2
+    "question": "Comment à été surnommé cet homme par la cimmunauté du net ? ",
+    "reponses": ["Bald beauty smile", "The IKEA dude", "Colg-mate", "Hide teh pain Harold"],
+    "bonne_reponse": 4
   },
   {
     "id": 6,
@@ -60,3 +60,4 @@
     "bonne_reponse": 1
   }
 ]
+git addgit add
