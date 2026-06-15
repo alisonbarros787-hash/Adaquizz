@@ -5,6 +5,17 @@
 *, *::before, *::after {
   box-sizing: border-box;
 }
+/* image de font d'écran */
+.background-image{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover; 
+  z-index: -1;
+}
+/* englobe tous les boutons */
 button:active {
     border-top: 2px solid #000000;
     border-left: 2px solid #000000;
@@ -16,25 +27,28 @@ button:active {
     padding-right: 22px;
     padding-bottom: 4px;
 }
+/* si le bouton est survolé */
 button:hover{
     cursor: url(https://cdn.custom-cursor.com/db/7647/32/meme-pop-cat-pointer.png) , pointer !important;
 }
+
+
 
 body {
   cursor: url(https://cdn.custom-cursor.com/db/7648/32/meme-pop-cat-cursor.png) , default !important;
   font-family: "MS Sans Serif", "Geneva", sans-serif;
   margin: 0;
-  background-image: url("for marin\average-2000s-desktop-v0-fqlqtn9b5ji91.webp");
-  background-attachment: fixed;
-  background-size: cover;
-  display: flex;
   min-height: 100vh;
-  justify-content: center;
+  justify-content: end;
+  display: flex;
   align-items: center;
+  padding-right: 8rem;
+  background-image: url(images/old-windows-1j0macarektn26kg.jpg);
+  background-size: cover;
 
-  padding: 20px;
 }
 
+/* onglet de commencement */
 .retro-window {
   background: #c0c0c0;
   border-top: 2px solid #ffffff;
@@ -45,8 +59,11 @@ body {
   max-width: 500px;
   box-shadow: 1px 1px 0 #808080 inset, -1px -1px 0 #dfdfdf inset;
   padding: 2px;
+  justify-self: end;
+  display: grid;
 }
 
+/* ou ce trouve le titre */
 .window-titlebar {
   background: #000080;
   color: #ffffff;
@@ -59,11 +76,13 @@ body {
   letter-spacing: 0.5px;
 }
 
+/* les 3boutons a coté su titre */
 .window-controls {
   display: flex;
   gap: 2px;
 }
 
+/* les 2boutons de en bas a droite */
 .win-btn {
   background: #c0c0c0;
   border-top: 1px solid #ffffff;
@@ -81,7 +100,7 @@ body {
   cursor: pointer;
   padding: 0;
 }
-
+/* si bouton appuyer */
 .win-btn:active {
   border-top: 1px solid #000000;
   border-left: 1px solid #000000;
@@ -90,19 +109,7 @@ body {
   padding-top: 2px;
   padding-left: 2px;
 }
-
-.window-menu {
-  display: flex;
-  gap: 16px;
-  padding: 6px 10px;
-  font-size: 14px;
-  border-bottom: 1px solid #808080;
-}
-
-.window-menu span::first-letter {
-  text-decoration: underline;
-}
-
+/* interieur ou vas ce trouver les q° reps */
 .window-content {
   padding: 16px;
 }
@@ -123,6 +130,7 @@ body {
   margin-top: 0;
 }
 
+/* bouton start and help */
 .action-row {
   display: flex;
   justify-content: flex-end;
@@ -158,6 +166,3 @@ body {
     text-decoration: none;
 }
 
-.window-controls win-btn close-btn{
-    background-color: rgb(176, 20, 20);
-}
