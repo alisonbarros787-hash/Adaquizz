@@ -6,6 +6,8 @@
   box-sizing: border-box;
 }
 
+/* englobe tous les boutons */
+
 button:active {
   border-top: 2px solid #000000;
   border-left: 2px solid #000000;
@@ -18,35 +20,40 @@ button:active {
   padding-bottom: 0.25em;
 }
 
-button:hover {
-  cursor: url(https://cdn.custom-cursor.com/db/7647/32/meme-pop-cat-pointer.png), pointer !important;
+/* si le bouton est survolé */
+button:hover{
+    cursor: url(https://cdn.custom-cursor.com/db/7647/32/meme-pop-cat-pointer.png) , pointer !important;
 }
+
 
 body {
   cursor: url(https://cdn.custom-cursor.com/db/7648/32/meme-pop-cat-cursor.png), default !important;
   font-family: "MS Sans Serif", "Geneva", sans-serif;
   margin: 0;
-  display: flex;
   min-height: 100vh;
   justify-content: center;
+  display: flex;
   align-items: center;
   font-size: clamp(14px, 1.6vw, 18px);
   padding: 1.25em;
+  background-color: #1f5a50;
 }
 
+/* onglet de commencement */
 .retro-window {
   background: #c0c0c0;
   border-top: 2px solid #ffffff;
   border-left: 2px solid #ffffff;
   border-right: 2px solid #000000;
   border-bottom: 2px solid #000000;
-  width: clamp(200px, 30vw, 400px);
-  max-height: 40vh;
+  width: 40rem;
+  max-height: 40rem;
   box-shadow: 1px 1px 0 #808080 inset, -1px -1px 0 #dfdfdf inset;
   padding: 2px;
   position: relative;
 }
 
+/* ou ce trouve le titre */
 .window-titlebar {
   background: #000080;
   color: #ffffff;
@@ -59,11 +66,13 @@ body {
   letter-spacing: 0.5px;
 }
 
+/* les 3boutons a coté su titre */
 .window-controls {
   display: flex;
   gap: 2px;
 }
 
+/* les 2boutons de en bas a droite */
 .win-btn {
   background: #c0c0c0;
   border-top: 1px solid #ffffff;
@@ -81,7 +90,7 @@ body {
   cursor: pointer;
   padding: 0;
 }
-
+/* si bouton appuyer */
 .win-btn:active {
   border-top: 1px solid #000000;
   border-left: 1px solid #000000;
@@ -90,7 +99,6 @@ body {
   padding-top: 2px;
   padding-left: 2px;
 }
-
 .window-content {
   padding: 1em;
 }
@@ -111,13 +119,26 @@ body {
   margin-top: 0;
 }
 
+/* bouton start and help */
 .action-row {
   display: flex;
   justify-content: flex-end;
   gap: 0.6em;
 }
 
-.classic-btn,
+#btn-commencer {
+  background: #c0c0c0;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+  padding: 0.4em 1.5em;
+  font-family: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  box-shadow: 1px 1px 0 #dfdfdf inset, -1px -1px 0 #808080 inset;
+}
+
 .help-btn {
   background: #c0c0c0;
   border-top: 2px solid #ffffff;
@@ -141,23 +162,9 @@ body {
 
 .retro-desktop {
   position: relative;
-  transform: translate(30%, -20%);
 }
 
 .cache {
   display: none;
 }
 
-#illustration-accueil {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  z-index: -2;
-}
-
-button {
-   position: relative;
-}
