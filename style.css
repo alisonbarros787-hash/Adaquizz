@@ -157,3 +157,7 @@ body {
   object-fit: contain;
   z-index: -2;
 }
+
+button {
+   position: relative;
+}
