@@ -5,34 +5,33 @@
 *, *::before, *::after {
   box-sizing: border-box;
 }
+
 button:active {
-    border-top: 2px solid #000000;
-    border-left: 2px solid #000000;
-    border-right: 2px solid #ffffff;
-    border-bottom: 2px solid #ffffff;
-    box-shadow: none;
-    padding-top: 8px;
-    padding-left: 26px;
-    padding-right: 22px;
-    padding-bottom: 4px;
+  border-top: 2px solid #000000;
+  border-left: 2px solid #000000;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  box-shadow: none;
+  padding-top: 0.5em;
+  padding-left: 1.6em;
+  padding-right: 1.4em;
+  padding-bottom: 0.25em;
 }
-button:hover{
-    cursor: url(https://cdn.custom-cursor.com/db/7647/32/meme-pop-cat-pointer.png) , pointer !important;
+
+button:hover {
+  cursor: url(https://cdn.custom-cursor.com/db/7647/32/meme-pop-cat-pointer.png), pointer !important;
 }
 
 body {
-  cursor: url(https://cdn.custom-cursor.com/db/7648/32/meme-pop-cat-cursor.png) , default !important;
+  cursor: url(https://cdn.custom-cursor.com/db/7648/32/meme-pop-cat-cursor.png), default !important;
   font-family: "MS Sans Serif", "Geneva", sans-serif;
   margin: 0;
-  background-image: url("for marin\average-2000s-desktop-v0-fqlqtn9b5ji91.webp");
-  background-attachment: fixed;
-  background-size: cover;
   display: flex;
   min-height: 100vh;
   justify-content: center;
   align-items: center;
-
-  padding: 20px;
+  font-size: clamp(14px, 1.6vw, 18px);
+  padding: 1.25em;
 }
 
 .retro-window {
@@ -41,21 +40,22 @@ body {
   border-left: 2px solid #ffffff;
   border-right: 2px solid #000000;
   border-bottom: 2px solid #000000;
-  width: 100%;
-  max-width: 500px;
+  width: clamp(200px, 30vw, 400px);
+  max-height: 40vh;
   box-shadow: 1px 1px 0 #808080 inset, -1px -1px 0 #dfdfdf inset;
   padding: 2px;
+  position: relative;
 }
 
 .window-titlebar {
   background: #000080;
   color: #ffffff;
-  padding: 3px 3px 3px 6px;
+  padding: 0.2em 0.2em 0.2em 0.4em;
   display: flex;
   justify-content: space-between;
   align-items: center;
   font-weight: bold;
-  font-size: 14px;
+  font-size: 0.9rem;
   letter-spacing: 0.5px;
 }
 
@@ -71,10 +71,10 @@ body {
   border-right: 1px solid #000000;
   border-bottom: 1px solid #000000;
   font-family: inherit;
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: bold;
-  width: 20px;
-  height: 20px;
+  width: 1.4em;
+  height: 1.4em;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -91,20 +91,8 @@ body {
   padding-left: 2px;
 }
 
-.window-menu {
-  display: flex;
-  gap: 16px;
-  padding: 6px 10px;
-  font-size: 14px;
-  border-bottom: 1px solid #808080;
-}
-
-.window-menu span::first-letter {
-  text-decoration: underline;
-}
-
 .window-content {
-  padding: 16px;
+  padding: 1em;
 }
 
 .info-box {
@@ -113,9 +101,9 @@ body {
   border-left: 2px solid #808080;
   border-right: 2px solid #ffffff;
   border-bottom: 2px solid #ffffff;
-  padding: 20px;
-  margin-bottom: 20px;
-  font-size: 14px;
+  padding: 1em;
+  margin-bottom: 1em;
+  font-size: 1rem;
   line-height: 1.5;
 }
 
@@ -126,38 +114,46 @@ body {
 .action-row {
   display: flex;
   justify-content: flex-end;
-  gap: 10px;
+  gap: 0.6em;
 }
 
-.classic-btn {
-  background: #c0c0c0;
-  border-top: 2px solid #ffffff;
-  border-left: 2px solid #ffffff;
-  border-right: 2px solid #000000;
-  border-bottom: 2px solid #000000;
-  padding: 6px 24px;
-  font-family: inherit;
-  font-size: 14px;
-  cursor: pointer;
-  box-shadow: 1px 1px 0 #dfdfdf inset, -1px -1px 0 #808080 inset;
-}
-
+.classic-btn,
 .help-btn {
   background: #c0c0c0;
   border-top: 2px solid #ffffff;
   border-left: 2px solid #ffffff;
   border-right: 2px solid #000000;
   border-bottom: 2px solid #000000;
-  padding: 6px 24px;
+  padding: 0.4em 1.5em;
   font-family: inherit;
-  font-size: 14px;
+  font-size: 0.9rem;
   cursor: pointer;
   box-shadow: 1px 1px 0 #dfdfdf inset, -1px -1px 0 #808080 inset;
 }
+
 .help-btn a {
-    text-decoration: none;
+  text-decoration: none;
 }
 
-.window-controls win-btn close-btn{
-    background-color: rgb(176, 20, 20);
+#ecran-accueil {
+  position: relative;
+}
+
+.retro-desktop {
+  position: relative;
+  transform: translate(30%, -20%);
+}
+
+.cache {
+  display: none;
+}
+
+#illustration-accueil {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  z-index: -2;
 }

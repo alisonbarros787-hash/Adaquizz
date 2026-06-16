@@ -21,18 +21,18 @@
     "id": 4,
     "question": "Quel est le nom de ce personnage",
     "reponses": ["Pepe the frog", "Mimi Matti", "Frogger", "Frenchy"],
-    "bonne_reponse": 1
+    "bonne_reponse": 0
   },
   {
     "id": 5,
     "question": "Comment à été surnommé cet homme par la communauté du net ? ",
-    "reponses": ["Bald beauty smile", "The IKEA dude", "Colg-mate", "Hide teh pain Harold"],
+    "reponses": ["Bald beauty smile", "The IKEA dude", "Colg-mate", "Hide the pain Harold"],
     "bonne_reponse": 3
   },
   {
     "id": 6,
     "question": "Quel est le nom de cette chanson mémorable que s'apprète à chanter ce jeune homme ? ",
-    "reponses": ["Beat it", "Fuk da police", "Choclate Rain", "California Dreamin'"],
+    "reponses": ["Beat it", "Fuk da police", "Chocolate Rain", "California Dreamin'"],
     "bonne_reponse": 2
   },
   {

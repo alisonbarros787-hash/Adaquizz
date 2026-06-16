@@ -10,7 +10,13 @@
 // Tu n'as pas besoin de les modifier.
 
 const btnCommencer = document.getElementById('btn-commencer')
-//... Crée autant de constantes que d'éléments HTML à récupérer
+const ecranAccueil = document.getElementById('ecran-accueil')
+const ecranQuestion = document.getElementById('ecran-question')
+const ecranResultats = document.getElementById('ecran-resultats')
+const titreQuiz = document.getElementById('titre-quiz')
+const descriptionQuiz = document.getElementById('description-quiz')
+const nbQuestions = document.getElementById('nb-questions')
+//... Crée autant de constantes que d'éléments HTML à récupére
 
 
 // ── État du quiz ─────────────────────────────
@@ -110,3 +116,7 @@ const afficherResultats = () => {
 //   - btn-rejouer   → remettre indexCourant et score à 0, revenir à l'accueil
 
 // Écris ton code ici
+btnCommencer.addEventListener('click', () => {
+  console.log('START a été cliqué !')
+  afficher(ecranQuestion)
+})
