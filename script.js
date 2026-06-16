@@ -131,8 +131,10 @@ btnCommencer.addEventListener('click', () => {
   afficher(ecranQuestion)
 
   btnSuivant.addEventListener('click', questionSuivante);
-})
 
-const ecranAccueil =
-document.getElementById("info-box");
+
+const descriptionQuizx =
+document.getElementById("description-quiz");
 descriptionQuiz.textContent = "Tu veux tester tes connaissances en culture meme ? ";
+afficher(descriptionQuiz)
+})

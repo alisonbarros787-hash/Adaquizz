@@ -168,3 +168,27 @@ body {
   display: none;
 }
 
+.numero-question {
+  background: #ffffff;
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  padding: 1em;
+  margin-bottom: 1em;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.question-btn {
+  background: #c0c0c0;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+  padding: 0.4em 1.5em;
+  font-family: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  box-shadow: 1px 1px 0 #dfdfdf inset, -1px -1px 0 #808080 inset;
+}
