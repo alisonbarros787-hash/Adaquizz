@@ -10,7 +10,13 @@
 // Tu n'as pas besoin de les modifier.
 
 const btnCommencer = document.getElementById('btn-commencer')
-//... Crée autant de constantes que d'éléments HTML à récupérer
+const ecranAccueil = document.getElementById('ecran-accueil')
+const ecranQuestion = document.getElementById('ecran-question')
+const ecranResultats = document.getElementById('ecran-resultats')
+const titreQuiz = document.getElementById('titre-quiz')
+const descriptionQuiz = document.getElementById('description-quiz')
+const nbQuestions = document.getElementById('nb-questions')
+//... Crée autant de constantes que d'éléments HTML à récupére
 
 
 // ── État du quiz ─────────────────────────────
@@ -30,7 +36,7 @@ fetch('questions.json')
   .then(response => response.json())
   .then(data => {
     questions = data
-    titreQuiz.textContent = 'AdaQuiz'
+    titreQuiz.textContent = 'C:AdaQuiz Know your meme'
     descriptionQuiz.textContent = 'Ton quiz personnalisé'
     nbQuestions.textContent = questions.length + ' questions'
   })
@@ -68,7 +74,17 @@ const afficher = (ecran) => {
 
 const afficherQuestion = () => {
   // Écris ton code ici
+  document.getElementById("id",index[0]) 
+  
+  afficherQuestion.textContent("question",index[0])
+
+  afficherQuestion.addEventListener("click", () =>
+{ ecranQuestion.classList.remove("cache")
+}	
+)
 }
+
+
 
 
 // ── TODO : verifierReponse ───────────────────
@@ -110,3 +126,13 @@ const afficherResultats = () => {
 //   - btn-rejouer   → remettre indexCourant et score à 0, revenir à l'accueil
 
 // Écris ton code ici
+btnCommencer.addEventListener('click', () => {
+  console.log('START a été cliqué !')
+  afficher(ecranQuestion)
+
+  btnSuivant.addEventListener('click', questionSuivante);
+})
+
+const ecranAccueil =
+document.getElementById("info-box");
+descriptionQuiz.textContent = "Tu veux tester tes connaissances en culture meme ? ";
