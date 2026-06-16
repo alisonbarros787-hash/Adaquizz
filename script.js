@@ -36,8 +36,8 @@ fetch('questions.json')
   .then(response => response.json())
   .then(data => {
     questions = data
-    titreQuiz.textContent = 'C:AdaQuiz Know your meme'
-    descriptionQuiz.textContent = 'Ton quiz personnalisé'
+    titreQuiz.textContent = '>C:ADAQUIZZ.exe Know your meme'
+    descriptionQuiz.textContent = 'Prêt.e à faire valoir tes compétences durement aquises à la sueur de ta box ? Alors réponds donc à ses'
     nbQuestions.textContent = questions.length + ' questions'
   })
 
