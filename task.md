@@ -20,12 +20,12 @@
 
 > question
 
-- [ ] question.json : compléter avec des questions
+- [x] question.json : compléter avec des questions
 
 > afficher_question
 
-- [ ] afficherQuestion()
-    - [ ] récupérer les données
+- [x] afficherQuestion()
+    - [x] récupérer les données
     - [ ] mettre à jour la question dans le html
     - [ ] générer des boutons pour la liste de réponse
 

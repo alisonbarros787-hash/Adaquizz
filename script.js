@@ -84,9 +84,25 @@ const afficherQuestion = () => {
 
   const enonce_balise = document.getElementById("ennonce-question")
   enonce_balise.textContent = enonce
-  console.log(enonce)
-  console.log(images)
+  
+  const conteneurReponses = document.getElementById('response_container')
+
+question.reponses.forEach((texteReponse, index) => {
+  const bouton = document.createElement('button')
+  bouton.textContent = texteReponse
+  conteneurReponses.appendChild(bouton)
+
+
+ questions++
+indexCourant++   
+
 }
+  
+) 
+ }
+
+  // listeReponses.innerHTML = ''
+
 
 // ── TODO : verifierReponse ───────────────────
 // Cette fonction est appelée quand une apprenante clique sur une réponse.
@@ -130,6 +146,7 @@ const afficherResultats = () => {
 btnCommencer.addEventListener('click', () => {
   console.log('START a été cliqué !')
   afficher(ecranQuestion)
+  afficherQuestion()
 
   btnSuivant.addEventListener('click', questionSuivante);
 
@@ -143,3 +160,5 @@ btnSuivant.addEventListener('click', () => {
     afficherResultats()
   }
 })
+
+  bouton.addEventListener('click', () => verifierReponse(index))
