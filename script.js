@@ -74,17 +74,8 @@ const afficher = (ecran) => {
 
 const afficherQuestion = () => {
   // Écris ton code ici
-  document.getElementById("id",index[0]) 
-  
-  afficherQuestion.textContent("question",index[0])
-
-  afficherQuestion.addEventListener("click", () =>
-{ ecranQuestion.classList.remove("cache")
-}	
-)
+  const question = questions[index]
 }
-
-
 
 
 // ── TODO : verifierReponse ───────────────────
@@ -133,8 +124,4 @@ btnCommencer.addEventListener('click', () => {
   btnSuivant.addEventListener('click', questionSuivante);
 
 
-const descriptionQuizx =
-document.getElementById("description-quiz");
-descriptionQuiz.textContent = "Tu veux tester tes connaissances en culture meme ? ";
-afficher(descriptionQuiz)
 })
