@@ -4,8 +4,7 @@
     "id": 1,
     "question": "Comment se nomme ce chat ?",
     "reponses": ["Bob Cat", "Nyan Cat", "Grumpy Cat", "Michel Catson"],
-    "bonne_reponse": 1,
-    "image" : "https://gifdb.com/images/high/nyan-cat-rbnlqzxbgvei37v8.gif"
+    "image" : "https://gifdb.com/images/high/nyan-cat-rbnlqzxbgvei37v8.gif",
     "explication" : "Assemblè à partir d'une Pop tart et d'un mignon chaton, Nyan cat est probablement un des meme les plus connus au monde, n'hesiter pas à aller ecouter des boucles de 10h pour ameliorer votre santé mentale.",
     "bonne_reponse": 1
   },
@@ -13,8 +12,7 @@
     "id": 2,
     "question": "De quel dessin animé provient cette image ?",
     "reponses": ["Shera et les princesses du pouvoir ", "2001 l'odyssée de l’espace ", "Musclor", "Les chevaliers du zodiaque"],
-    "bonne_reponse": 3,
-    "image" : "images/musclor_aaaaaah.jpeg"
+    "image" : "images/musclor_aaaaaah.jpeg",
     "explication" : "HEYYEYAAEYAAAEYAEYAA ! Une des pièce maitresse du musée de l'internet, jetz un oeil par vous même ;) ",
     "bonne_reponse": 3
   },
@@ -22,8 +20,7 @@
     "id": 3,
     "question": "Que dit ce personnage ?",
     "reponses": ["I like train", "At least my coffe's hot know", "This is fine", "Comment est votre blanquette ?"],
-    "bonne_reponse": 2,
-    "image" : "images/this_is_fine - Copie.jpeg"
+    "image" : "images/this_is_fine - Copie.jpeg",
     "explication" : "This is fine provient du webcomic \"Gunshow\" crée par K.C. Green, imprimé en 2013. Il sa'git des deux premieres pages d'un planche complète qui a marqué les esprits.",
     "bonne_reponse": 2
   },
@@ -31,17 +28,14 @@
     "id": 4,
     "question": "Quel est le nom de ce personnage",
     "reponses": ["Pepe the frog", "Mimi Matti", "Frogger", "Frenchy"],
-    "bonne_reponse": 0,
-    "image" : "images/pepe_the_frog.webp"
+    "image" : "images/pepe_the_frog.webp",
     "explication" : "Symbole vivant sur 4chan, son image est détourné à son inssue plus tard et est reprit par des groupement fascite comme un de leurs symbole",
     "bonne_reponse": 0
   },
   {
     "id": 5,
     "question": "Comment à été surnommé cet homme par la communauté du net ? ",
-    "reponses": ["Bald beauty smile", "The IKEA dude", "Colg-mate", "Hide teh pain Harold"],
-    "bonne_reponse": 3,
-    "image" : "images/hide_the_pain_harnold.jpeg"
+    "image" : "images/hide_the_pain_harnold.jpeg",
     "reponses": ["Bald beauty smile", "The IKEA dude", "Colg-mate", "Hide the pain Harold"],
     "explication" : "Un modle sur une image \"stock\" retient l'attention des internautes par son regard sembalant appler à l'aide dans un environement aseptisé. on lui donnera ce nom par la suite. ",
     "bonne_reponse": 3
@@ -49,9 +43,7 @@
   {
     "id": 6,
     "question": "Quel est le nom de cette chanson mémorable que s'apprète à chanter ce jeune homme ? ",
-    "reponses": ["Beat it", "Fuk da police", "Choclate Rain", "California Dreamin'"],
-    "bonne_reponse": 2,
-    "image" : "images/chocolate_rain.webp"
+    "image" : "images/chocolate_rain.webp",
 
     "reponses": ["Beat it", "Fuk da police", "Chocolate Rain", "California Dreamin'"],
     "explication" : "Posté en avril 2007 sur Youtube, elle decroche par la suite un Youtube award.",
@@ -61,8 +53,7 @@
     "id": 7,
     "question": "Voici une légende vivante d'internet, l'un des premiers meme jamais établi, quel est son nom ?",
     "reponses": ["Thor's in", "The naked hipster", "Franck Leboeuf", "Techno Viking"],
-    "bonne_reponse": 3,
-    "image" : "images/techno-viking.jpg"
+    "image" : "images/techno-viking.jpg",
     "explication" : "Il a porté plainte envers l'auteur de la vidéo par la suite, qui lui a réalisé  un documentaire sur les phénomenes qu'entraine le partage de contenu sur internet.",
     "bonne_reponse": 3
   },
@@ -70,17 +61,14 @@
     "id": 8,
     "question": "Que vaut ce sourire malicieux de cette jeune fille ? ",
     "reponses": ["Un incendie", "Un camion à glace", "Une fête foraine", "Son frère attaché à un arbre"],
-    "bonne_reponse": 0,
-    "image" : "images/modified_girl - .jpeg"
+    "image" : "images/modified_girl - .jpeg",
     "explication" : "Photo prise par on père, qui remporte d'ailleurs un concourt de photo en 2007 grace à elle.",
     "bonne_reponse": 0
   },
   {
     "id": 9,
     "question": "Nothing to worry about, it's just...",
-    "reponses": ["A dog with some pants", "A collective illusion", "some wierd design", "...dad... you're back home ?"],
-    "bonne_reponse": 0,
-    "image" : "images/just_a_chill_guy.jpeg"
+    "image" : "images/just_a_chill_guy.jpeg",
     "reponses": ["A dog with some pants", "a chill guy", "some wierd design", "...dad... you're back home ?"],
     "explication" : "Cette chimère est le résultat d'un assemblage d'un jeune graçon et son chien provenant d'un livre pour enfant.",
     "bonne_reponse": 1
@@ -89,8 +77,7 @@
     "id": 10,
     "question": "Quel bruit va faire cette batte ?",
     "reponses": ["Chounk", "Bang", "Bonk", "Ka-boum"],
-    "bonne_reponse": 2,
-    "image" : "images/bonk-meme - without.png"
+    "image" : "images/bonk-meme - without.png",
     "explication" : "Il ya des choses qui ne s'expliquent pas...",
     "bonne_reponse": 2
   }
