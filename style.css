@@ -159,5 +159,6 @@ body {
 }
 
 button {
-   position: relative;
+  width: auto;
+  height: auto;
 }
