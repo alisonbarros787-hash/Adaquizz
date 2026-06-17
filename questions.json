@@ -35,8 +35,8 @@
   {
     "id": 5,
     "question": "Comment à été surnommé cet homme par la communauté du net ? ",
-    "reponses": ["Bald beauty smile", "The IKEA dude", "Colg-mate", "Hide teh pain Harold"],
     "image" : "images/hide_the_pain_harnold.jpeg",
+    "reponses": ["Bald beauty smile", "The IKEA dude", "Colg-mate", "Hide the pain Harold"],
     "explication" : "Un modle sur une image \"stock\" retient l'attention des internautes par son regard sembalant appler à l'aide dans un environement aseptisé. on lui donnera ce nom par la suite. ",
     "bonne_reponse": 3
   },
