@@ -74,7 +74,16 @@ const afficher = (ecran) => {
 
 const afficherQuestion = () => {
   // Écris ton code ici
-  const question = questions[index]
+  const question = questions[indexCourant]
+  console.log(question);
+
+  const enonce = questions[indexCourant].question
+
+  const reponses = questions[indexCourant].reponses
+
+  const enonce_balise = document.getElementById("ennonce-question")
+  enonce_balise.textContent = enonce
+  
 }
 
 
@@ -92,6 +101,7 @@ const afficherQuestion = () => {
 
 const verifierReponse = (indexChoisi) => {
   // Écris ton code ici
+  const 
 }
 
 
@@ -121,7 +131,6 @@ btnCommencer.addEventListener('click', () => {
   console.log('START a été cliqué !')
   afficher(ecranQuestion)
 
-  btnSuivant.addEventListener('click', questionSuivante);
-
+   btnSuivant.addEventListener('click', questionSuivante);
 
 })
